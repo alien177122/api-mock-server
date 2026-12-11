@@ -1,0 +1,11 @@
+{
+  "name": "api-mock-server",
+  "version": "0.1.0",
+  "description": "Generate a mock REST server from an OpenAPI/Swagger spec with dynamic responses.",
+  "type": "module",
+  "bin": { "mockapi": "./dist/cli.js" },
+  "scripts": { "build": "tsc", "dev": "node --loader tsx src/cli.ts" },
+  "devDependencies": { "typescript": "^5.6.0", "tsx": "^4.0.0", "@types/node": "^22.0.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/alien177122/api-mock-server" }
+}
